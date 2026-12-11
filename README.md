@@ -10,7 +10,7 @@ In Chapter 16 I built an NLP spam classifier for SMS messages and reached 98.65%
 Through these projects I developed skills in data preprocessing, model tuning, visualization and evaluation, and I learned to explain what a model is doing and where it can go wrong.<br>
 These projects prepare me for real-world machine learning tasks because they follow the same workflow used in practice: understand the business problem, prepare and explore the data, choose and tune a model, evaluate it honestly, and present the results clearly.<br>
 AI Statement<br>
-I used Muse, an AI assistant, to help me build these notebooks in Colab. I asked Muse to help with coding, debugging and explanations, and I used its explanations to understand the concepts behind each step. I did not use Colab's built-in Gemini for these projects.<br>
+I used Muse, to help me build these notebooks in Colab. I asked Muse to help with coding, debugging and explanations, and I used its explanations to understand the concepts behind each step. I did not use Colab's built-in Gemini for these projects.<br>
 Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
 Project 2 Chapter 3: Classification<br>
